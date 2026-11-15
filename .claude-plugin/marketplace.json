@@ -177,7 +177,7 @@
         "url": "https://github.com/augiefra/claude-mods.git",
         "path": "plugins/token-weather-usage",
         "ref": "main",
-        "sha": "1f931f45d298bbc8cd8c836a67136666a7f49bbe"
+        "sha": "e14b5055be35309172448d1243c220c4cb0b89a9"
       },
       "policy": {
         "installation": "AVAILABLE",
